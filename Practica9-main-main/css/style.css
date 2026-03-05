@@ -1,0 +1,36 @@
+/* Configuración global punto 13 */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --naranja: #D35400;
+}
+
+body {
+    background-color: #f4f7f6;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Selector para Article punto 13 */
+article {
+    background-color: rgb(230, 245, 245); /* Color solicitado en el PDF */
+    min-height: 80vh;
+}
+
+/* Selector para Nav punto 13 */
+nav {
+    background-color: rgb(56, 55, 55) !important;
+}
+
+.card-title {
+    color: var(--naranja);
+    font-weight: bold;
+}
+
+.footer-custom {
+    background-color: #2c3e50 !important;
+    border-top: 6px solid var(--naranja);
+}
